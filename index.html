@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html style="scroll-behavior: smooth;">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IDEM</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  </head>
+  <body class="has-navbar-fixed-top">
+    <!-- navbar start -->
+    <nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <!-- navbar items, navbar burger... -->
+            <a href="#" class="navbar-item is-size-4">
+              <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Icon.png" alt="Website icon" onerror="this.onerror=null; this.src='../Icon.png'">
+            </a>
+        </div>
+        <div class="navbar-menu">
+            <div class="navbar-start">
+              <a class="navbar-item" href="#">Home</a>
+              <a class="navbar-item" href="#about">About</a>
+              <a class="navbar-item" href="#maps">Maps</a>
+            </div>
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-link has-text-black" href="#footer">Contacts</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </nav>
+    <!-- navbar end -->
+
+  <!-- Heading title start -->
+    <section class="section is-medium" style="margin-bottom: 100px;">
+      <div class="container">
+        <center>
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Icon.png" alt="Website icon" height="45%" width="45%" onerror="this.onerror=null; this.src='../Icon.png'">
+        </center>
+        <br>
+        <h1 class="title has-text-centered">
+          Welcome to <strong>IDEM</strong>
+        </h1>
+        <p class="subtitle has-text-centered">
+          WebGIS informasi daerah demonstrasi 2025
+        </p>
+      </div>
+      <br>
+      <div class="columns is-desktop is-centered is-2 is-vcentered">
+        <div class="column is-narrow" style="padding-left: 5px;">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\LOGO GIS FIX.png" alt="Logo GIS" height="80px" width="80px" onerror="this.onerror=null; this.src='../Asset/LOGO GIS FIX.png'">
+        </div>
+        <div class="column is-narrow" style="padding-right: 5px;">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Logo-transparant-1024x576 3.png" alt="Logo GIS" height="300px" width="300px" onerror="this.onerror=null; this.src='../Asset/Logo-transparant-1024x576 3.png'">
+        </div>
+      </div>
+    </section>
+  <!-- Heading title end -->
+
+  <section id="about" class="section is-medium has-background-grey-darker">
+    <!-- Heading 2 title start -->
+    <div class="block">
+      <h2 class="title has-text-centered">
+        Informasi apapun <strong class="has-text-link">WebGIS</strong> akan membantu
+      </h2>
+    </div>
+    <!-- Heading 2 title end -->
+
+    <!-- 2 info cards start -->
+    <br>
+    <div class="columns is-desktop is-centered is-8">
+      <div class="column is-narrow">
+        <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\fotoDemo2.jpg" alt="fotoDemo2" width="300" height="300" style="border: none; border-radius: 10px 10px 10px 10px;" onerror="this.onerror=null; this.src='../Asset/fotoDemo2.jpg'">
+        <div style="margin-top: 10px; margin-bottom: 10px;">
+          <h1 class="title is-4 has-text-centered">
+            Titik lokasi demonstrasi
+          </h1>
+        </div>
+        <div style="width:300px">
+          <p class="subtitle is-6 has-text-centered">
+            Peta dibawah menunjukkan daerah di seluruh indonesia yang sedang
+            atau sudah mengalami demo semenjak <strong class="has-text-link">25 Agustus 2025</strong> sampai saat ini.
+          </p>
+        </div>
+      </div>
+      <div class="column is-narrow">
+        <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\fotoDemo1.jpg" alt="fotoDemo1" width="300" height="300" style="border: none; border-radius: 10px 10px 10px 10px;" onerror="this.onerror=null; this.src='../Asset/fotoDemo1.jpg'">
+        <div style="margin-top: 10px; margin-bottom: 10px;">
+          <h1 class="title is-4 has-text-centered">
+            Tujuan
+          </h1>
+        </div>
+        <div style="width:300px">
+          <p class="subtitle is-6 has-text-centered">
+            WebGIS ini bertujuan untuk memberikan wawasan terhadap
+            skala demonstrasi yang sedang dialami seluruh Indonesia dengan menyediakan
+            <em>bird's eye view</em> dari seluruh Indonesia.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- 3 info cards end -->
+  </section>
+
+  <!-- Map display start -->
+  <section id="maps" class="section is-medium">
+    <center>
+      <div style="width:500px">
+        <h3 class="title has-text-centered">Peta persebaran</h3>
+        <p class="subtitle has-text-centered">
+          Dibawah adalah data titik persebaran unjuk rasa di seluruh
+          Indonesia dari tanggal <strong class="has-text-link">25 Agustus 2025</strong>
+          sampai <strong class="has-text-link">4 September 2025</strong>.
+        </p>
+      </div>
+    </center>
+    <br>
+    <div>
+      <center>
+        <iframe src="QGIS\qgis2web_2025_09_04-23_04_38_731600\index.html" width="80%" height="300" style="border: none; border-radius: 5px 5px 5px 50px;"></iframe>
+      </center>
+    </div>
+  </section>
+  <!-- Map display end -->
+  </body>
+
+  <footer id="footer">
+    <div class="columns is-desktop is-centered is-2 has-background-black">
+      <div class="column" style="margin:50px">
+        <div>
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Icon.png" alt="Website icon" height="150px" width="150px" onerror="this.onerror=null; this.src='../Icon.png'">
+        </div>
+        <div style="margin-top: 10px;">
+          <div class="icon-text" style="margin-top: 5px; margin-bottom: 5px;">
+            <span class="icon has-text-light">
+              <i class="fa-solid fa-phone"></i>
+            </span>
+            <span>+62 818-164-040</span>
+          </div>
+          <div class="icon-text" style="margin-top: 5px; margin-bottom: 5px;">
+            <span class="icon has-text-light">
+              <i class="fa-brands fa-google"></i>
+            </span>
+            <span>iirvantegary@gmail.com</span>
+          </div>
+          <a href="www.linkedin.com/in/irvan-tegar-yunadi" class="has-text-grey-light">
+            <div class="icon-text" style="margin-top: 5px; margin-bottom: 5px;">
+              <span class="icon has-text-light">
+                <i class="fa-brands fa-linkedin"></i>
+              </span>
+              <span>Irvan Tegar Yunadi</span>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/iiirvanh._?igsh=bjVtcjdxcHlkb2Z0" class="has-text-grey-light">
+            <div class="icon-text" style="margin-top: 5px; margin-bottom: 5px;">
+              <span class="icon has-text-light">
+                <i class="fa-brands fa-instagram"></i>
+              </span>
+              <span>@iiirvanh._</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="column" style="margin:50px">
+        <p class="has-text-right">Made with:</p>
+        <div class="has-text-right">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Bulma Logo White.png" alt="Website icon" style="margin:10px" height="150px" width="150px" onerror="this.onerror=null; this.src='../Asset/Bulma Logo White.png'">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Google_Earth_Icon.png" alt="Website icon" style="margin:10px" height="50px" width="50px" onerror="this.onerror=null; this.src='../Asset/Google_Earth_Icon.png'">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\QGIS_logo,_2017(1).svg" alt="Website icon" style="margin:10px" height="150px" width="150px" onerror="this.onerror=null; this.src='../Asset/QGIS_logo,_2017(1).svg'">
+        </div>
+        <div class="has-text-right">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Visual_Studio_Code_1.35_icon.svg" alt="Website icon" style="margin:10px" height="50px" width="50px" onerror="this.onerror=null; this.src='../Asset/Visual_Studio_Code_1.35_icon.svg'">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Wikipedia-logo.png" alt="Website icon" style="margin:10px" height="50px" width="50px" onerror="this.onerror=null; this.src='../Asset/Wikipedia-logo.png'">
+          <img src="D:\Projects\MBC Lab\LAC\Real week 5\Week5_Task\Asset\Microsoft_Office_Excel_(2019–present).svg" alt="Website icon" style="margin:10px" height="50px" width="50px" onerror="this.onerror=null; this.src='../Asset/Microsoft_Office_Excel_(2019–present).svg'">
+        </div>
+      </div>
+    </div>
+  </footer>
+</html>
